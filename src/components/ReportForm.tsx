@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useState, useEffect } from 'react';
@@ -17,6 +16,7 @@ import { useToast } from '@/hooks/use-toast';
 import { Loader2, Camera, MapPin, Sparkles, Send } from 'lucide-react';
 import { incidentTagSuggester } from '@/ai/flows/incident-tag-suggester';
 import { Badge } from '@/components/ui/badge';
+import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 
 const formSchema = z.object({
   type: z.enum(['Accident', 'Roadblock', 'Heavy Traffic', 'Hazard', 'Other']),
