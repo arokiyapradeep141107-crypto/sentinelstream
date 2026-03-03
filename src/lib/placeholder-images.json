@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "accident-1",
+      "description": "Traffic accident on a highway",
+      "imageUrl": "https://images.unsplash.com/photo-1667834845220-087f7c25af72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0cmFmZmljJTIwYWNjaWRlbnR8ZW58MHx8fHwxNzcyNTc4NjUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "traffic accident"
+    },
+    {
+      "id": "roadblock-1",
+      "description": "Road construction roadblock",
+      "imageUrl": "https://images.unsplash.com/photo-1507415710579-79b32edf8a78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9hZCUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NzI1MjU4NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "road construction"
+    },
+    {
+      "id": "traffic-1",
+      "description": "Heavy traffic jam in city",
+      "imageUrl": "https://images.unsplash.com/photo-1605776988089-105148e14767?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cmFmZmljJTIwamFtfGVufDB8fHx8MTc3MjU3ODY1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "traffic jam"
+    }
+  ]
 }
